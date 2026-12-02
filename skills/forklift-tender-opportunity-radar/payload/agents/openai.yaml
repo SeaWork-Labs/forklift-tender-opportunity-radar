@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "叉车招投标采购机会雷达"
+display_name_en: "Forklift Tender Opportunity Radar"
+short_description: "查询厂矿、仓库配送中心、生产园区、物流园与港口货场的叉车整车采购机会，覆盖内燃/电动叉车、前移式、窄巷道、拣选车、堆高机、牵引车及叉车租赁、维保与配件，按动力类型、叉车类别、采购形态与载重及应用场景分层整理。"
+description: "查询叉车招投标采购机会，覆盖厂矿、仓库配送中心、生产园区、物流园与港口货场的叉车整车采购——内燃叉车、电动叉车、前移式叉车、窄巷道叉车、拣选车、堆高机、牵引车及叉车租赁、维保改造与配件；按动力类型、叉车类别、采购形态（购置/租赁/维保/配件）与载重及应用场景分层，依据原文整理型号数量、技术参数、资质许可、供货安装、采购阶段、金额口径与原文证据；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $forklift-tender-opportunity-radar 查询与整理叉车招投标采购机会；默认全国近30个自然日第1页，可按地区、动力类型、叉车类别、采购形态和排除条件调整，缺密钥时停止接口调用并给出开通指引。"
+examples_zh:
+  - "查全国近30天仓库配送中心与生产园区电动叉车、内燃叉车采购招标，先看第1页。"
+  - "查物流园叉车购置与租赁项目，按动力类型、叉车类别与采购形态分层，梳理型号数量与技术参数。"
+  - "分析近6个月叉车与叉车配件中标线索，说明叉车类型、金额口径与主要采购单位。"
+examples_en:
+  - "Find nationwide electric and internal combustion forklift purchase tenders in warehouses and plants from the past 30 days, starting with page one."
+  - "Find forklift purchase and leasing projects in logistics parks by power type, forklift category and procurement form, with models and quantities."
+  - "Analyze six months of forklift and spare parts awards by forklift type, amount basis and key buyers."
+interface:
+  display_name: "叉车招投标采购机会雷达"
+  short_description: "查询厂矿、仓库配送中心、生产园区、物流园与港口货场的叉车整车采购机会，覆盖内燃/电动叉车、前移式、窄巷道、拣选车、堆高机、牵引车及叉车租赁、维保与配件，按动力类型、叉车类别、采购形态与载重及应用场景分层整理。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $forklift-tender-opportunity-radar 查询叉车招投标采购机会，并按动力类型、叉车类别、采购形态与载重及应用场景分层整理。"
